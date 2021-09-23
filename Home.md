@@ -12,5 +12,3 @@ Agenda:
 Description:
 The group decided to split up tasks and meet during the following tutorial (September 23rd).
 
-
-

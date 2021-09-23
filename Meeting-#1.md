@@ -1,4 +1,3 @@
-Meeting #1 
 September 19th, 2021, 5pm - 6pm – Discord Meeting 
 Agenda: 
 - Go through Sprint #1 rubric.

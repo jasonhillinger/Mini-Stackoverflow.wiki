@@ -1,0 +1,2 @@
+Discussed in more detail of work to be done and prioritized certain task to allow workflow to continue at a continuous rate. A place holder page is to be made so that backend developers are not being prevented from completing their task.
+More discussion on presentation planning and group report was done. Amanda, Hadrian, Noor, and Johny will be presenting in the pre-recorded video. 
